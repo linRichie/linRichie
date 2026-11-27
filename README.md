@@ -1,42 +1,45 @@
-## 你好，我是老王 👋
+## 你好，我是老王
 
-运维开发工程师（DevOps），7 年+ 一线运维实战，正在转型 AI 应用开发。
-边学边用 AI 的实测派——用 AI 把想法做成产品，把踩过的坑写成文章。
+运维做了七年，现在在学把 **AI 嵌进日常工作流**：能跑起来的小工具和能复现的文章，比口号重要。
 
-### 最近在做
+手账站点：[moniter.top](https://www.moniter.top/)（工作 / 学习 / 生活）
 
-- **AI 日报 Agent**：自动完成「检索 → 抓取 → 分析 → 成图」，每天早上产出单文件 HTML 晨报仪表盘
-- **Color-Walk**：图片生成配色方案，CodeBuddy 项目的功能规划与前端落地
-- **AI 简历助手**：模板变量填充 + PDF 生成的求职匹配工具
-- **knowpile**：2500+ 篇笔记的个人知识库——Obsidian + 自动知识图谱 + 可视化仪表盘，工程化第二大脑
+<details open>
+<summary><strong>最近在折腾</strong></summary>
 
-### 技能栈
+- **AI 日报 Agent**：每天早上一条流水线——检索、抓取、分析、成图——落到一份 HTML 晨报  
+- **Color-Walk**：从图片抽配色，给 CodeBuddy 做功能与前端  
+- **AI 简历助手**：变量模板 + PDF，做求职匹配  
+- **knowpile**：两千五百多篇笔记，Obsidian + 知识图谱 + 可视化看板  
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Jenkins](https://img.shields.io/badge/-Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![AI Coding](https://img.shields.io/badge/-AI%20Coding-191919?style=flat-square&logo=anthropic&logoColor=white)
+</details>
 
-### 工作主线
+<details>
+<summary><strong>工作里负责的事</strong></summary>
 
-- **版本发布系统（DevOps）**：支撑 20+ 微服务并行发布，发版效率较 2025 年提升 50%+
-- **监控系统**：核心链路监控覆盖与故障预警
-- **工程提效**：Jenkins 批量构建脚本、企微通知自动化
+- 版本发布：20+ 微服务并行，发版效率 2025 年以来提升 50%+  
+- 监控：核心链路与预警  
+- 提效：Jenkins 批量构建、企业微信通知自动化  
 
-### 边学边写
+</details>
 
-运营公众号「**老王折腾AI**」——生图、拍摄修图、AI Coding、AI 视频，只写亲手实测过的内容。
-微信搜一搜「老王折腾AI」。
+<details>
+<summary><strong>常用手感</strong></summary>
 
-### 关于我
+Python · Vue · Jenkins · Linux · Bash · Git · AI Coding（日常在 Cursor / Claude 里写代码）
 
-📷 摄影 ｜ 📈 A股 · 港股 · 可转债 · 黄金 ETF ｜ 📍 深圳
+</details>
 
-🌐 个人手账：[moniter.top](https://www.moniter.top/) ——记录工作、学习与生活
+<details>
+<summary><strong>公众号</strong></summary>
+
+「**老王折腾AI**」：生图、拍摄修图、AI Coding、AI 视频。只写我亲手做过、能复现的。  
+微信搜一搜：**老王折腾AI**
+
+</details>
+
+深圳 · 摄影 · 股票与 ETF 当业余读物
 
 ---
 
-⭐ 信一句话：工具用过才算会，坑踩过才写文。
+⭐ 工具用过才算会，坑踩过才写文。
