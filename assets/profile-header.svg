@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">老王的折腾记录</title>
+  <desc id="desc">白色底上的深松绿色中文标题，右侧由绿色矩形与白色留空组成摄影取景窗，表达观察、实践与记录。</desc>
+  <rect width="1200" height="300" fill="#ffffff"/>
+  <g fill="#164a3a" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="76" font-weight="600" letter-spacing="2">
+    <text x="52" y="120">老王的</text>
+    <text x="52" y="218">折腾记录</text>
+  </g>
+  <rect x="690" width="510" height="300" fill="#164a3a"/>
+  <rect x="752" y="40" width="328" height="220" fill="#d5e5d8"/>
+  <path d="M752 222 871 103 989 222Z" fill="#39745a"/>
+  <path d="M860 260 1037 83 1080 126V260Z" fill="#246047"/>
+  <circle cx="1012" cy="102" r="28" fill="#ffffff"/>
+  <path d="M730 76V24h52M1050 24h52v52M1102 224v52h-52M782 276h-52v-52" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <path d="M1138 126v48M1114 150h48" fill="none" stroke="#8cbaa1" stroke-width="4"/>
+</svg>
